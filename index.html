@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>oSSe 성과판 · oSSe Dashboard</title>
+<style>
+:root{--bg:#f7f7f5;--panel:#fff;--text:#1d1d1f;--muted:#5f6368;--line:#e3e3e0;--accent:#1a5fd0}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--panel:#1d1d20;--text:#ececef;--muted:#a3a3aa;--line:#2e2e33;--accent:#7aa7ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.7 -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 16px 64px}
+h1{font-size:1.9rem;line-height:1.3;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:1.15rem;margin:0 0 8px}
+p,li{margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 28px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 22px 12px;margin:0 0 16px}
+ul{padding-left:20px;margin:0 0 10px}
+a{color:var(--accent)}
+footer{color:var(--muted);font-size:.875rem;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+  <h1>oSSe 성과판</h1>
+  <p class="sub">oSSe Dashboard · A Nest 내부 도구 / internal tool</p>
+
+  <section lang="ko">
+    <h2>무엇인가요</h2>
+    <p>oSSe 성과판은 A Nest가 운영하는 유튜브 채널의 성과를 한 화면에서 보기 위한 내부용 데스크톱 프로그램입니다. 일반에 제공하는 서비스가 아니며, 운영자가 자기 채널에만 사용합니다.</p>
+    <ul>
+      <li>채널별 조회수, 시청 시간, 구독자 증감, 예상 수익을 날짜별로 보여 줍니다.</li>
+      <li>YouTube Analytics의 <b>읽기 전용</b> 권한만 사용합니다. 영상 업로드, 수정, 삭제, 댓글 작성 같은 권한은 요청하지 않습니다.</li>
+      <li>채널마다 따로 허락을 받으며, 받은 숫자는 운영자의 PC 안에만 저장합니다. 외부 서버로 보내지 않습니다.</li>
+    </ul>
+    <p><a href="/privacy">개인정보처리방침 보기</a></p>
+  </section>
+
+  <section lang="en">
+    <h2>About</h2>
+    <p>oSSe Dashboard is an internal desktop application used by A Nest to review the performance of the YouTube channels it operates. It is not offered to the public; the operator uses it only for its own channels.</p>
+    <ul>
+      <li>It shows daily views, watch time, subscribers gained and lost, and estimated revenue per channel.</li>
+      <li>It requests <b>read-only</b> YouTube Analytics access only. It never uploads, edits or deletes videos, and never posts comments.</li>
+      <li>Each channel is authorized separately, and the retrieved figures are stored only on the operator's own computer. Nothing is sent to an external server.</li>
+    </ul>
+    <p><a href="/privacy">Privacy Policy</a></p>
+  </section>
+
+  <footer>A Nest · <a href="mailto:admin@anestworks.com">admin@anestworks.com</a></footer>
+</main>
+</body>
+</html>
